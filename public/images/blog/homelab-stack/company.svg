@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Geist, 'Segoe UI', system-ui, -apple-system, sans-serif"><defs>
+<radialGradient id="glow" cx="0.2" cy="0.2" r="0.85"><stop offset="0" stop-color="#f0abfc" stop-opacity="0.12"/><stop offset="1" stop-color="#0b0b12" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.85" cy="0.9" r="0.7"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.08"/><stop offset="1" stop-color="#0b0b12" stop-opacity="0"/></radialGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker>
+<style>
+.m{fill:#8ea2ff;font-size:13px;font-family:'Geist Mono', Consolas, ui-monospace, monospace;letter-spacing:1.5px}
+.t{fill:#f4f4f5;font-size:19px;font-weight:600}
+.t2{fill:#f4f4f5;font-size:16px;font-weight:600}
+.s{fill:#a1a1aa;font-size:14px}
+.xs{fill:#a1a1aa;font-size:12.5px}
+.n{fill:#a1a1aa;font-size:12px;font-family:'Geist Mono', Consolas, ui-monospace, monospace}
+.c{fill:#e4e4e7;font-size:13px;font-family:'Geist Mono', Consolas, ui-monospace, monospace}
+.f{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 18;animation:fl 1.1s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-20}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="700" fill="#0b0b12"/><rect width="1200" height="700" fill="url(#glow)"/><rect width="1200" height="700" fill="url(#glow2)"/>
+
+<text x="40" y="52" class="m" text-anchor="start" >IF THIS WERE A SMALL COMPANY</text>
+<text x="40" y="82" class="s" text-anchor="start" >The same jobs a ten-person startup's IT has to cover, and what covers them here.</text>
+<rect x="40" y="120" width="266" height="120" rx="16" fill="#13131c" stroke="#f0abfc" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="40" y="120" width="266" height="120" rx="16" fill="#f0abfc" fill-opacity="0.10" stroke="#f0abfc" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.002;0.022;0.140;0.160;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="66" cy="154" r="5" fill="#f0abfc"/>
+<text x="82" y="160" class="t2" text-anchor="start" >Identity + SSO</text>
+<text x="64" y="196" class="s" text-anchor="start" >Authentik</text>
+<rect x="324" y="120" width="266" height="120" rx="16" fill="#13131c" stroke="#c4b5fd" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="324" y="120" width="266" height="120" rx="16" fill="#c4b5fd" fill-opacity="0.10" stroke="#c4b5fd" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.085;0.105;0.223;0.243;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="350" cy="154" r="5" fill="#c4b5fd"/>
+<text x="366" y="160" class="t2" text-anchor="start" >Source + CI/CD</text>
+<text x="348" y="196" class="s" text-anchor="start" >GitLab, runners, Renovate</text>
+<rect x="608" y="120" width="266" height="120" rx="16" fill="#13131c" stroke="#8ea2ff" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="608" y="120" width="266" height="120" rx="16" fill="#8ea2ff" fill-opacity="0.10" stroke="#8ea2ff" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.169;0.189;0.307;0.327;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="634" cy="154" r="5" fill="#8ea2ff"/>
+<text x="650" y="160" class="t2" text-anchor="start" >Config management</text>
+<text x="632" y="196" class="s" text-anchor="start" >Ansible + Semaphore</text>
+<rect x="892" y="120" width="266" height="120" rx="16" fill="#13131c" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="892" y="120" width="266" height="120" rx="16" fill="#fbbf24" fill-opacity="0.10" stroke="#fbbf24" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.252;0.272;0.390;0.410;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="918" cy="154" r="5" fill="#fbbf24"/>
+<text x="934" y="160" class="t2" text-anchor="start" >Secrets</text>
+<text x="916" y="196" class="s" text-anchor="start" >Infisical, Bitwarden</text>
+<rect x="40" y="258" width="266" height="120" rx="16" fill="#13131c" stroke="#f97316" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="40" y="258" width="266" height="120" rx="16" fill="#f97316" fill-opacity="0.10" stroke="#f97316" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.335;0.355;0.473;0.493;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="66" cy="292" r="5" fill="#f97316"/>
+<text x="82" y="298" class="t2" text-anchor="start" >Network + security</text>
+<text x="64" y="334" class="s" text-anchor="start" >pfSense, OPNsense, UniFi,</text>
+<text x="64" y="356" class="s" text-anchor="start" >Tailscale</text>
+<rect x="324" y="258" width="266" height="120" rx="16" fill="#13131c" stroke="#4ade80" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="324" y="258" width="266" height="120" rx="16" fill="#4ade80" fill-opacity="0.10" stroke="#4ade80" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.419;0.439;0.557;0.577;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="350" cy="292" r="5" fill="#4ade80"/>
+<text x="366" y="298" class="t2" text-anchor="start" >Monitoring + alerting</text>
+<text x="348" y="334" class="s" text-anchor="start" >Prometheus, Grafana,</text>
+<text x="348" y="356" class="s" text-anchor="start" >Alertmanager</text>
+<rect x="608" y="258" width="266" height="120" rx="16" fill="#13131c" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="608" y="258" width="266" height="120" rx="16" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.502;0.522;0.640;0.660;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="634" cy="292" r="5" fill="#22d3ee"/>
+<text x="650" y="298" class="t2" text-anchor="start" >Logs</text>
+<text x="632" y="334" class="s" text-anchor="start" >Loki + Alloy, Graylog</text>
+<rect x="892" y="258" width="266" height="120" rx="16" fill="#13131c" stroke="#f87171" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="892" y="258" width="266" height="120" rx="16" fill="#f87171" fill-opacity="0.10" stroke="#f87171" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.585;0.605;0.723;0.743;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="918" cy="292" r="5" fill="#f87171"/>
+<text x="934" y="298" class="t2" text-anchor="start" >Uptime + paging</text>
+<text x="916" y="334" class="s" text-anchor="start" >Uptime Kuma, ntfy, Apprise</text>
+<rect x="40" y="396" width="266" height="120" rx="16" fill="#13131c" stroke="#4ade80" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="40" y="396" width="266" height="120" rx="16" fill="#4ade80" fill-opacity="0.10" stroke="#4ade80" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.669;0.689;0.807;0.827;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="66" cy="430" r="5" fill="#4ade80"/>
+<text x="82" y="436" class="t2" text-anchor="start" >Backup + recovery</text>
+<text x="64" y="472" class="s" text-anchor="start" >PBS, Backrest / restic</text>
+<rect x="324" y="396" width="266" height="120" rx="16" fill="#13131c" stroke="#c4b5fd" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="324" y="396" width="266" height="120" rx="16" fill="#c4b5fd" fill-opacity="0.10" stroke="#c4b5fd" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.752;0.772;0.890;0.910;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="350" cy="430" r="5" fill="#c4b5fd"/>
+<text x="366" y="436" class="t2" text-anchor="start" >Docs + diagrams</text>
+<text x="348" y="472" class="s" text-anchor="start" >Outline, Excalidraw</text>
+<rect x="608" y="396" width="266" height="120" rx="16" fill="#13131c" stroke="#8ea2ff" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="608" y="396" width="266" height="120" rx="16" fill="#8ea2ff" fill-opacity="0.10" stroke="#8ea2ff" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.835;0.855;0.973;0.993;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="634" cy="430" r="5" fill="#8ea2ff"/>
+<text x="650" y="436" class="t2" text-anchor="start" >Remote access</text>
+<text x="632" y="472" class="s" text-anchor="start" >Guacamole, Termix, RustDesk</text>
+<rect x="892" y="396" width="266" height="120" rx="16" fill="#13131c" stroke="#f0abfc" stroke-opacity="0.4" stroke-width="1.5"/>
+<rect x="892" y="396" width="266" height="120" rx="16" fill="#f0abfc" fill-opacity="0.10" stroke="#f0abfc" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.919;0.939;1.057;1.077;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<circle cx="918" cy="430" r="5" fill="#f0abfc"/>
+<text x="934" y="436" class="t2" text-anchor="start" >Jobs + automation</text>
+<text x="916" y="472" class="s" text-anchor="start" >Dagu, Node-RED,</text>
+<text x="916" y="494" class="s" text-anchor="start" >Home Assistant</text>
+<text x="40" y="562" class="s" text-anchor="start" >None of these is exotic. The interesting part is that they're wired together: one login, one alert path, one git history.</text>
+<text x="40" y="588" class="xs" text-anchor="start" >Each box can be rebuilt from git plus a short list of secrets, which is the bar I'd want at work too.</text></svg>

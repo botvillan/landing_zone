@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Geist, 'Segoe UI', system-ui, -apple-system, sans-serif"><defs>
+<radialGradient id="glow" cx="0.2" cy="0.2" r="0.85"><stop offset="0" stop-color="#f0abfc" stop-opacity="0.12"/><stop offset="1" stop-color="#0b0b12" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.85" cy="0.9" r="0.7"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.08"/><stop offset="1" stop-color="#0b0b12" stop-opacity="0"/></radialGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker>
+<style>
+.m{fill:#8ea2ff;font-size:13px;font-family:'Geist Mono', Consolas, ui-monospace, monospace;letter-spacing:1.5px}
+.t{fill:#f4f4f5;font-size:19px;font-weight:600}
+.t2{fill:#f4f4f5;font-size:16px;font-weight:600}
+.s{fill:#a1a1aa;font-size:14px}
+.xs{fill:#a1a1aa;font-size:12.5px}
+.n{fill:#a1a1aa;font-size:12px;font-family:'Geist Mono', Consolas, ui-monospace, monospace}
+.c{fill:#e4e4e7;font-size:13px;font-family:'Geist Mono', Consolas, ui-monospace, monospace}
+.f{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:2 18;animation:fl 1.1s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-20}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+<rect width="1200" height="600" fill="#0b0b12"/><rect width="1200" height="600" fill="url(#glow)"/><rect width="1200" height="600" fill="url(#glow2)"/>
+
+<text x="40" y="52" class="m" text-anchor="start" >THREE KINDS OF BACKUP, TWO DESTINATIONS</text>
+<rect x="40" y="110" width="360" height="100" rx="16" fill="#13131c" stroke="#8ea2ff" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="40" y="124" width="4" height="72" rx="2" fill="#8ea2ff"/>
+<text x="62" y="152" class="t2" text-anchor="start" >Whole VMs and LXCs</text>
+<text x="62" y="180" class="s" text-anchor="start" >Proxmox's own backup jobs</text>
+<rect x="40" y="240" width="360" height="100" rx="16" fill="#13131c" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="40" y="254" width="4" height="72" rx="2" fill="#22d3ee"/>
+<text x="62" y="282" class="t2" text-anchor="start" >Docker volumes + configs</text>
+<text x="62" y="310" class="s" text-anchor="start" >proxmox-backup-client, encrypted</text>
+<rect x="40" y="370" width="360" height="100" rx="16" fill="#13131c" stroke="#c4b5fd" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="40" y="384" width="4" height="72" rx="2" fill="#c4b5fd"/>
+<text x="62" y="412" class="t2" text-anchor="start" >App data, by tier</text>
+<text x="62" y="440" class="s" text-anchor="start" >Backrest (restic) over SFTP</text>
+<rect x="640" y="120" width="300" height="200" rx="18" fill="#13131c" stroke="#4ade80" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="640" y="136" width="4" height="168" rx="2" fill="#4ade80"/>
+<text x="662" y="160" class="t2" text-anchor="start" >Proxmox Backup Server</text>
+<text x="662" y="192" class="s" text-anchor="start" >· deduplicated chunks</text>
+<text x="662" y="218" class="s" text-anchor="start" >· client-side encryption</text>
+<text x="662" y="244" class="s" text-anchor="start" >· verify jobs re-read data</text>
+<text x="662" y="270" class="s" text-anchor="start" >· garbage collection weekly</text>
+<rect x="640" y="360" width="300" height="140" rx="18" fill="#13131c" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1.5"/>
+<rect x="640" y="376" width="4" height="108" rx="2" fill="#fbbf24"/>
+<text x="662" y="400" class="t2" text-anchor="start" >restic repository</text>
+<text x="662" y="432" class="s" text-anchor="start" >· separate disk, separate tool</text>
+<text x="662" y="458" class="s" text-anchor="start" >· pruned weekly, checked monthly</text>
+<path d="M400,160 C520,160 520,200 640,200" stroke="#71717a" stroke-width="1.5" fill="none" opacity="0.6"/><path d="M400,160 C520,160 520,200 640,200" class="f" stroke="#8ea2ff" opacity="0.85"/>
+<circle r="4" fill="#8ea2ff"><animateMotion dur="2.6s" begin="0.0s" repeatCount="indefinite" path="M400,160 C520,160 520,200 640,200"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle>
+<path d="M400,290 C520,290 520,240 640,240" stroke="#71717a" stroke-width="1.5" fill="none" opacity="0.6"/><path d="M400,290 C520,290 520,240 640,240" class="f" stroke="#22d3ee" opacity="0.85"/>
+<circle r="4" fill="#22d3ee"><animateMotion dur="2.6s" begin="0.8s" repeatCount="indefinite" path="M400,290 C520,290 520,240 640,240"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+<path d="M400,420 C520,420 520,430 640,430" stroke="#71717a" stroke-width="1.5" fill="none" opacity="0.6"/><path d="M400,420 C520,420 520,430 640,430" class="f" stroke="#c4b5fd" opacity="0.85"/>
+<circle r="4" fill="#c4b5fd"><animateMotion dur="2.6s" begin="1.6s" repeatCount="indefinite" path="M400,420 C520,420 520,430 640,430"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></circle>
+<rect x="980" y="120" width="180" height="380" rx="18" fill="#13131c" stroke="#71717a" stroke-opacity="0.5" stroke-width="1.5"/>
+<text x="1070" y="150" class="n" text-anchor="middle" >KEPT FOR</text>
+<text x="1070" y="200" text-anchor="middle" font-size="34" font-weight="700" fill="#f4f4f5" letter-spacing="-1">14</text>
+<text x="1070" y="222" class="xs" text-anchor="middle" >daily</text>
+<text x="1070" y="278" text-anchor="middle" font-size="34" font-weight="700" fill="#f4f4f5" letter-spacing="-1">8</text>
+<text x="1070" y="300" class="xs" text-anchor="middle" >weekly</text>
+<text x="1070" y="356" text-anchor="middle" font-size="34" font-weight="700" fill="#f4f4f5" letter-spacing="-1">12</text>
+<text x="1070" y="378" class="xs" text-anchor="middle" >monthly</text>
+<text x="1070" y="434" text-anchor="middle" font-size="34" font-weight="700" fill="#f4f4f5" letter-spacing="-1">3</text>
+<text x="1070" y="456" class="xs" text-anchor="middle" >yearly</text>
+<text x="40" y="540" class="s" text-anchor="start" >The important tiers run at 03:00, right after GitLab writes its own dump at 02:45. Secrets and identity are their own tier.</text>
+<text x="40" y="564" class="xs" text-anchor="start" >Two tools on purpose: if one has a bad day, the other still has a copy.</text></svg>
