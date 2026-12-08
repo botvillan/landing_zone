@@ -3,7 +3,7 @@ import { site } from '../config';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
 const home = path === `${base}/` || path === base || path === '/';
-const items = [['About', 'about'], ['Projects', 'projects'], ['Blog', 'blog'], ['Contact', 'contact']];
+const items = [['About', 'about'], ['Certifications', 'certifications', 'Certs'], ['Projects', 'projects'], ['Blog', 'blog'], ['Contact', 'contact']];
 ---
 <header>
   <div class="inner">
@@ -12,9 +12,9 @@ const items = [['About', 'about'], ['Projects', 'projects'], ['Blog', 'blog'], [
       {!home && <span class="name" aria-hidden="true">{site.name}</span>}
     </a>
     <nav aria-label="Main">
-      {items.map(([label, slug]) => {
+      {items.map(([label, slug, short]) => {
         const href = `${base}/${slug}/`;
-        return <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>;
+        return <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined} aria-label={label}>{short ? <><span class="long">{label}</span><span class="short">{short}</span></> : label}</a>;
       })}
     </nav>
   </div>
@@ -30,15 +30,18 @@ const items = [['About', 'about'], ['Projects', 'projects'], ['Blog', 'blog'], [
   nav a { color: var(--muted); text-decoration: none; font-size: 0.925rem; padding: 0.4rem 0.8rem; border-radius: 999px; transition: color 0.2s, background 0.2s; }
   nav a:hover { color: var(--text); background: rgba(255, 255, 255, 0.05); }
   nav a[aria-current] { color: var(--text); background: rgba(255, 255, 255, 0.08); }
+  .short { display: none; }
   @media (prefers-reduced-motion: reduce) { .mark, .brand:hover .mark { transition: none; transform: none; } }
   @media (max-width: 40rem) {
     .inner { flex-wrap: nowrap; gap: 0.75rem; padding-block: 0.65rem; }
     .mark { width: 2.4rem; height: 2.4rem; font-size: 0.95rem; flex-shrink: 0; }
     .name { display: none; }
     nav { gap: 0; }
-    nav a { font-size: 0.98rem; padding: 0.5rem 0.6rem; }
+    nav a { font-size: 0.92rem; padding: 0.5rem 0.4rem; }
+    .long { display: none; }
+    .short { display: inline; }
   }
   @media (max-width: 22.5rem) {
-    nav a { font-size: 0.9rem; padding: 0.45rem 0.42rem; }
+    nav a { font-size: 0.82rem; padding: 0.45rem 0.25rem; }
   }
 </style>
