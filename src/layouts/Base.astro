@@ -1,32 +1,39 @@
 ---
+// Self-hosted fonts: Bricolage Grotesque for headings, Instrument Sans for text,
+// Instrument Serif italic for accents, JetBrains Mono for labels and code.
+import '@fontsource-variable/bricolage-grotesque/opsz.css';
+import '@fontsource-variable/instrument-sans';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
+import '@fontsource-variable/jetbrains-mono';
 import '../styles/global.css';
+import Backdrop from '../components/Backdrop.astro';
 import Nav from '../components/Nav.astro';
 import { site } from '../config';
-const { title, description = site.description } = Astro.props;
+const { title, description = site.description, quote: showQuote = true } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | Data Engineer, Automation & Homelab`;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.role}`;
 const quotes = site.quotes ?? [];
 let h = 0; for (const c of Astro.url.pathname) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-const quote = quotes.length ? quotes[h % quotes.length] : '';
+const quote = showQuote && quotes.length ? quotes[h % quotes.length] : '';
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#09090b" />
     <meta name="description" content={description} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <title>{fullTitle}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&display=swap" />
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={site.name} href={`${base}/rss.xml`} />
     <link rel="sitemap" href={`${base}/sitemap-index.xml`} />
   </head>
   <body>
+    <Backdrop />
     <a class="skip" href="#main">Skip to content</a>
     <Nav />
     <main id="main"><slot /></main>
@@ -40,8 +47,11 @@ const quote = quotes.length ? quotes[h % quotes.length] : '';
         </nav>
       </div>
     </footer>
+    <script>
+      import '../scripts/motion';
+    </script>
     <style>
-      footer { position: relative; z-index: 2; border-top: 1px solid var(--line); background: var(--ink); color: var(--faint); font: 400 0.8125rem/1.5 var(--code); }
+      footer { position: relative; z-index: 2; border-top: 1px solid var(--line); background: rgba(9, 9, 11, 0.55); backdrop-filter: blur(12px); color: var(--faint); font: 400 0.8125rem/1.5 var(--code); }
       .quote { width: min(100% - 2rem, var(--wide)); margin: 0 auto; padding: 2.5rem 0 0; font: 500 clamp(1.15rem, 2.4vw, 1.5rem)/1.35 var(--display); letter-spacing: -0.02em; color: var(--text); opacity: 0.85; }
       .inner { width: min(100% - 2rem, var(--wide)); margin-inline: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 2rem; }
       footer nav { display: flex; gap: 1.25rem; }

@@ -20,7 +20,9 @@ const items = [['About', 'about'], ['Certifications', 'certifications', 'Certs']
   </div>
 </header>
 <style>
-  header { position: sticky; top: 0; z-index: 20; background: rgba(9, 9, 11, 0.7); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid var(--line); }
+  header { position: sticky; top: 0; z-index: 20; background: rgba(9, 9, 11, 0.7); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid var(--line); transition: background-color 0.35s, border-color 0.35s, backdrop-filter 0.35s; }
+  /* Mercury-style: clear at the top of the page, frosted once you scroll. Stays frosted without JavaScript. */
+  :global(html.js:not([data-scrolled])) header { background: transparent; border-bottom-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
   .inner { width: min(100% - 2rem, var(--wide)); margin-inline: auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1.5rem; padding-block: 0.75rem; }
   .brand { display: inline-flex; align-items: center; gap: 0.7rem; color: var(--text); text-decoration: none; }
   .mark { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 10px; font: 700 0.9rem/1 var(--display); letter-spacing: -0.04em; color: var(--ink); background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12) inset, 0 6px 20px -6px rgba(142, 162, 255, 0.7); transition: transform 0.25s, box-shadow 0.25s; }

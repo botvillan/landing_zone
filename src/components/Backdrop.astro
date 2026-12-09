@@ -1,0 +1,26 @@
+---
+// The site-wide background: a slow flowing light field (scripts/backdrop.ts) that drifts as you
+// scroll and brightens around the pointer, a dot grid that lights up near the pointer, and film grain.
+// Without WebGL or with reduced motion, a still gradient shows instead.
+---
+<div class="backdrop" aria-hidden="true">
+  <div class="still"></div>
+  <canvas id="backdrop"></canvas>
+  <div class="dots"></div>
+  <div class="dots lit"></div>
+  <div class="grain"></div>
+</div>
+<script>
+  import '../scripts/backdrop';
+</script>
+<style>
+  .backdrop { position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--ink); }
+  .backdrop > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .still { background: radial-gradient(60rem 36rem at 80% -10%, rgba(92, 108, 255, 0.18), transparent 70%), radial-gradient(50rem 30rem at 0% 100%, rgba(120, 70, 220, 0.12), transparent 70%); }
+  canvas { opacity: 0; transition: opacity 1.6s ease; }
+  canvas.on { opacity: 1; }
+  .dots { background-image: radial-gradient(rgba(255, 255, 255, 0.5) 1px, transparent 1.2px); background-size: 28px 28px; opacity: 0.07; mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, 0.4)); }
+  .dots.lit { opacity: 0.55; mask-image: radial-gradient(circle 240px at var(--mx, -999px) var(--my, -999px), #000, transparent 70%); background-image: radial-gradient(rgba(170, 185, 255, 0.9) 1px, transparent 1.3px); }
+  .grain { opacity: 0.07; mix-blend-mode: overlay; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  @media (hover: none) { .dots.lit { display: none; } }
+</style>
